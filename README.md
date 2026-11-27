@@ -1,1 +1,1 @@
-Where ambitious ideas ignite into high-performance code and modern software solutions.
+Where ambitious ideas ignite into high-performance code 
