@@ -1,5 +1,5 @@
 # ==========================================
-# Project: IgniteCore ig  
+# Project: IgniteCore  
 # Description:
 # Where ambitious ideas ignite into high-performance
 # code and modern software solutions.
