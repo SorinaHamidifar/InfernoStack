@@ -1,5 +1,5 @@
 # ==========================================
-# Project: IgniteCore ignite into high-perform
+# Project: IgniteCore ignite into high-per
 # Description:
 # Where ambitious ideas ignite into high-performance
 # code and modern software solutions.
